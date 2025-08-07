@@ -1,0 +1,39 @@
+{
+    "products": [
+        {
+            "id": 12,
+            "name": "WEB x 35",
+            "price": 29,
+            "in_stock": true
+        },
+        {
+            "id": 13,
+            "name": "WEB x 36",
+            "price": 129,
+            "in_stock": false
+        },
+        {
+            "id": 14,
+            "name": "WEB yy 35",
+            "price": 329,
+            "in_stock": true
+        }
+    ],
+    "posts": [
+        {
+            "id": 1,
+            "title": "json-server",
+            "author": "typicode"
+        }
+    ],
+    "comments": [
+        {
+            "id": 1,
+            "body": "some comment",
+            "postId": 1
+        }
+    ],
+    "profile": {
+        "name": "typicode"
+    }
+}
